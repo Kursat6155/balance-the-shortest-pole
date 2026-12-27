@@ -68,6 +68,8 @@ No. The critical length of a delayed balancing task is known from the work of St
 - [draw-a-wind-tunnel](https://github.com/Kursat6155/draw-a-wind-tunnel): draw a shape, measure its drag and beat the record
 - [lightest-bridge](https://github.com/Kursat6155/lightest-bridge): draw a truss and compare it with the proven lightest design
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
+- [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
+- [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
 
 ## Citation and author
 
