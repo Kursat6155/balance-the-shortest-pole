@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How short a pole can you balance?</title>
+<meta name="description" content="Test your reaction time, then balance a pole that keeps getting shorter. A short proof tells you where a robot as slow as you must fail.">
+<link rel="canonical" href="https://kursat6155.github.io/balance-the-shortest-pole/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How short a pole can you balance?">
+<meta property="og:description" content="Your reaction time sets a limit for a robot. Can you beat it?">
+<meta property="og:url" content="https://kursat6155.github.io/balance-the-shortest-pole/">
+<meta property="og:image" content="https://kursat6155.github.io/balance-the-shortest-pole/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M14 28L20 9' stroke='%2317262f' stroke-width='3'/><path d='M7 28h14' stroke='%2317262f' stroke-width='4'/><circle cx='21' cy='7' r='5' fill='%23d8412f'/></svg>">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<main>
+  <h1>How short a pole can you balance?</h1>
+  <p>Short poles fall faster than you can react. First catch a falling ball to measure your reaction time. Then balance a pole that shrinks every five seconds.</p>
+  <canvas id="game" tabindex="0" role="img" aria-label="Game field. Space catches the ball or starts the pole. Left and right arrow keys move the base."></canvas>
+  <progress id="bar" max="1" value="0" hidden aria-label="Time held at this length"></progress>
+  <p id="status" role="status">Start with the ball test, or go straight to the pole.</p>
+  <div class="tools">
+    <button id="catch" class="main">Catch the ball</button>
+    <button id="balance" class="main">Balance the pole</button>
+    <button id="copy" hidden>Copy my result</button>
+  </div>
+  <textarea id="share" rows="3" aria-label="Your result" hidden></textarea>
+  <p id="verdict"></p>
+
+  <section>
+    <h2>A robot as slow as you</h2>
+    <p>This robot reacts to the tilt and to how fast the tilt changes, but it sees both late. It uses the best possible settings for that delay. Make the pole shorter and find the point where it fails.</p>
+    <canvas id="robot" role="img" aria-label="A robot balances a pole"></canvas>
+    <p id="robot-text" role="status"></p>
+    <div class="tools">
+      <label>Reaction time <input type="range" id="delay" min="50" max="400" step="1" value="200"> <output id="delay-out"></output></label>
+      <label>Pole <input type="range" id="length" min="3" max="100" step="1" value="60"> <output id="length-out"></output></label>
+    </div>
+    <div class="tools">
+      <button id="push">Push it</button>
+      <button id="restart">Start again</button>
+      <button id="mine" disabled>Use my values</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>The limit is a falling ball</h2>
+    <p>The shortest pole such a robot can balance is as long as the distance a ball falls within its reaction time. At 200 milliseconds that is 20 cm. No settings can do better, and <a href="https://github.com/Kursat6155/balance-the-shortest-pole/blob/main/docs/PROOF.md">the proof</a> takes two derivatives.</p>
+    <p>You are not this robot. People also predict, and prediction can go below the limit. The price is that small errors in what you see grow into large movements.</p>
+  </section>
+
+  <section>
+    <h2>What to keep in mind</h2>
+    <p>Your screen and mouse add their own delay, often some tens of milliseconds. Both tests contain it, so compare them with each other and not with a laboratory value. The pole here is light with a ball on top. For a plain stick the limit is 1.5 times longer.</p>
+    <p class="links"><a href="https://github.com/Kursat6155/balance-the-shortest-pole">Source and proof</a>
+    <a href="https://eigenarium.com/en/sim/inverted-pendulum/">Tune your own controller on Eigenarium</a>
+    <a href="https://kursat6155.github.io/draw-a-wind-tunnel/">Play next: draw a shape with less drag</a></p>
+  </section>
+</main>
+<footer>Made by <a href="https://github.com/Kursat6155">Kürşat Deniz</a></footer>
+</body>
+</html>
