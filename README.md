@@ -1,6 +1,6 @@
-# How short a pole can you balance?
+# Balance the Shortest Pole: A Browser Game About Reaction Time
 
-Short poles fall faster than you can react. **For a robot that reacts as slowly as you, the limit is exactly the distance a ball falls within your reaction time.** Measure your reaction, then try to beat it.
+A browser game that measures your reaction time and sets it against the shortest pole a delayed controller can balance.
 
 ### [▶ Play in your browser](https://kursat6155.github.io/balance-the-shortest-pole/)
 
@@ -9,6 +9,8 @@ Short poles fall faster than you can react. **For a robot that reacts as slowly 
 [![CI](https://github.com/Kursat6155/balance-the-shortest-pole/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/balance-the-shortest-pole/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![No dependencies](https://img.shields.io/badge/browser_code-no_dependencies-blue.svg)
+
+Short poles fall faster than you can react. **For a robot that reacts as slowly as you, the limit is exactly the distance a ball falls within your reaction time.** Measure your reaction, then try to beat it.
 
 ## How to play
 
@@ -59,10 +61,6 @@ No. The critical length of a delayed balancing task is known from the work of St
 - **Reacting to a ball and correcting a pole are different tasks.** Your delay need not be the same in both. The comparison is a good estimate, not a medical test.
 - **The theorem is about small tilts.** After a real push the robot needs a longer pole. In our simulation, a modest push needs 2.5 times the limit.
 
-## Go further
-
-[**Inverted Pendulum on Eigenarium**](https://eigenarium.com/en/sim/inverted-pendulum/), on my free site with 48 live science simulations, lets you tune a controller yourself and compare it with an optimal one.
-
 ## Related projects
 
 - [draw-a-wind-tunnel](https://github.com/Kursat6155/draw-a-wind-tunnel): draw a shape, measure its drag and beat the record
@@ -70,6 +68,13 @@ No. The critical length of a delayed balancing task is known from the work of St
 - [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim): keep a power grid alive in a browser game on real grid physics
 - [outguess-the-machine](https://github.com/Kursat6155/outguess-the-machine): guard three gates against an attacker that learns your habits
 - [guard-the-grid](https://github.com/Kursat6155/guard-the-grid): stop false meter readings that no alarm can see, at the lowest possible price
+
+## Related simulations
+
+- [Inverted Pendulum](https://eigenarium.com/en/sim/inverted-pendulum/): automatic balancing of the same system.
+- [PID Control](https://eigenarium.com/en/sim/pid-control/): the controller family used for it.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Citation and author
 
